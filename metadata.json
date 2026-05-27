@@ -1,0 +1,10 @@
+{
+  "name": "Looksmaxxing Hub",
+  "description": "Elite aesthetic evaluation protocol analyzer featuring high-precision AI looksmaxxing scans and global mogging leaderboards.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-headline: "Montserrat", sans-serif;
+  --font-mono: "Space Grotesk", monospace;
+  
+  --color-pink-primary: #ff7eb9;
+  --color-cyan-primary: #00daf8;
+  --color-brand-obsidian: #0b0b0b;
+  --color-brand-charcoal: #121212;
+  --color-brand-border: #334155;
+  --color-brand-silver: #e2e8f0;
+}
+
+/* Custom looksmaxxing styles */
+.glass-card {
+  background: rgba(18, 18, 18, 0.85);
+  backdrop-filter: blur(12px);
+  border: 1px solid #334155;
+}
+
+.pink-accent-border {
+  border-left: 4px solid #ff7eb9;
+}
+
+.cyan-accent-border {
+  border-left: 4px solid #00daf8;
+}
+
+.scan-line {
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, #00daf8, transparent);
+  position: absolute;
+  top: 0;
+  box-shadow: 0 0 12px #00daf8;
+  animation: scan 3s linear infinite;
+  pointer-events: none;
+}
+
+.scan-line-pink {
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, #ff7eb9, transparent);
+  position: absolute;
+  top: 0;
+  box-shadow: 0 0 12px #ff7eb9;
+  animation: scan 3s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes scan {
+  0% { top: 0%; opacity: 0; }
+  10% { opacity: 1; }
+  90% { opacity: 1; }
+  100% { top: 100%; opacity: 0; }
+}
+
+/* Hide scrollbars but keep functionality */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Smooth active scale effect */
+.btn-active:active {
+  transform: scale(0.97);
+  transition: transform 0.1s ease;
+}
